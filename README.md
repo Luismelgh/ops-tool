@@ -13,7 +13,7 @@ Modular automation starter with reusable agents, scripts, and config.
 From the project root:
 
 ```bash
-python scripts/run_api_agent.py
+python3 scripts/run_api_agent.py
 ```
 
 Or run it directly:
@@ -25,7 +25,7 @@ Or run it directly:
 To pass a custom config file:
 
 ```bash
-python scripts/run_api_agent.py --config config/api.json
+python3 scripts/run_api_agent.py --config config/api.json
 ```
 
 The default config (`config/api.json`) calls a real public API endpoint:
